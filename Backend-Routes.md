@@ -14,7 +14,7 @@
 * DELETE /api/events/:id - Removes a note (destroy)
 * POST /api/events/:event_id/tags - Creates a new tag (create)
 
-
+# Extra
 * MongoDB - NoSQL database in mLab to save user information 
 * Express - Router to handle API calls to the database
 * Git - version control software for team collaboration
