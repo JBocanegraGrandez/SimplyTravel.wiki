@@ -4,7 +4,7 @@ SimplyTravel is a MERN stack (MongoDB, Express, React, and Node) project aimed a
 
 
 #### Wiki Pages
-* [MVP List]
+* [MVP List]()
 * [Database Schema]()
 * [Sample State]()
 * [Backend Routes]()
