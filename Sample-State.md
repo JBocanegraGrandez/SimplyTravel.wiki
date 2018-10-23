@@ -1,5 +1,5 @@
-`
-{
+```
+{  
   entities: {
 
     users: {
@@ -11,6 +11,7 @@
         password: '913jaijdskdn21i13nasdmasd023',
         date: 'Mon Oct 22 2018 21:51:02 GMT-0700 (Pacific Daylight Time)'
       },
-      
+   }     
 }
-`
+
+```
